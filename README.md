@@ -17,18 +17,18 @@ Computer Science student interested in backend development, systems, and buildin
 
 ## `$ tech --stack`
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-111111?style=flat-square\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-111111?style=flat-square\&logo=javascript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-111111?style=flat-square\&logo=cplusplus\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-111111?style=flat-square\&logo=nodedotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-111111?style=flat-square\&logo=express\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-111111?style=flat-square\&logo=mongodb\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-111111?style=flat-square\&logo=supabase\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-111111?style=flat-square\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-111111?style=flat-square\&logo=github\&logoColor=white)" />
-\</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
 **Core Concepts:** Data Structures & Algorithms
 
@@ -56,25 +56,29 @@ A personal finance application. Contributed to AI integration and testing.
 
 ## `$ cat stack.txt`
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rushikesh45-code&layout=normal&langs_count=6&theme=transparent&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Rushikesh45-code\&layout=normal\&langs_count=6\&theme=transparent\&hide_border=true\&bg_color=0D1117\&title_color=FFFFFF\&text_color=FFFFFF)" alt="Most used programming languages" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushikesh45-code&layout=normal&langs_count=6&theme=transparent&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF" alt="Most used programming languages" />
+</p>
 
 ## `$ github --activity`
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Rushikesh45-code&theme=transparent&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA](https://github-readme-streak-stats.herokuapp.com/?user=Rushikesh45-code\&theme=transparent\&hide_border=true\&background=00000000\&ring=FFFFFF\&fire=FFFFFF\&currStreakLabel=FFFFFF\&sideLabels=FFFFFF\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=AAAAAA)" alt="GitHub streak statistics" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Rushikesh45-code&theme=transparent&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub streak statistics" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh45-code&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh45-code\&bg_color=0D1117\&color=FFFFFF\&line=FFFFFF\&point=FFFFFF\&area=true\&area_color=FFFFFF\&hide_border=true)" alt="GitHub contribution graph" /> \</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh45-code&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" alt="GitHub contribution graph" />
+</p>
 
 ---
 
 ## `$ connect`
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Rushikesh45-code](https://github.com/Rushikesh45-code)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-111111?style=flat-square\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/rushikeshshedage/](https://www.linkedin.com/in/rushikeshshedage/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-111111?style=flat-square\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Rushikesh45-code">
+    <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/rushikeshshedage/">
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
