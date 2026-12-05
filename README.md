@@ -92,13 +92,26 @@ A personal finance application. Contributed to AI integration and testing.
 
 ---
 
-## `$ connect`
+## `$ ./connect.sh`
 
 <p align="center">
-  <a href="https://github.com/Rushikesh45-code">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <code>&gt; open to talking about backend, systems and side projects</code>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/rushikeshshedage/">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-let's_connect-FF6B6B?style=for-the-badge&labelColor=0D1117" alt="Connect with me on LinkedIn" />
   </a>
+  &nbsp;
+  <a href="https://github.com/Rushikesh45-code?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-browse_my_code-2DD4BF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Browse my GitHub repositories" />
+  </a>
+    &nbsp;
+  <a href="mailto:rushikeshhs45@gmail.com">
+    <img src="https://img.shields.io/badge/Email-say_hello-FBBF24?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Send me an email" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><code>exit 0</code> · thanks for scrolling this far</sub>
 </p>
