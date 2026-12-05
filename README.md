@@ -48,10 +48,9 @@ Computer Science student interested in backend development, systems, and buildin
   <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
----
-
 **Core Concepts:** Data Structures & Algorithms
 
+---
 ## `$ cat stack.txt`
 
 <p align="center">
