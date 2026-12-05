@@ -57,7 +57,7 @@ A personal finance application. Contributed to AI integration and testing.
 ## `$ cat stack.txt`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushikesh45-code&layout=normal&langs_count=6&theme=transparent&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF" alt="Most used programming languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rushikesh45-code&layout=normal&langs_count=6&theme=transparent&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=FFFFFF" alt="Most used programming languages" />
 </p>
 
 ## `$ github --activity`
@@ -67,7 +67,7 @@ A personal finance application. Contributed to AI integration and testing.
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh45-code&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" alt="GitHub contribution graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rushikesh45-code&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" alt="GitHub contribution graph" />
 </p>
 
 ---
