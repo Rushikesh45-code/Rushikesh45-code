@@ -15,24 +15,24 @@ I'm a Computer Science student interested in backend development, systems, and b
 
 ### Tech Stack
 
-**Languages:** Python · JavaScript · C++
-**Backend:** Node.js · Express.js
-**Database:** MongoDB · PostgreSQL
-**Tools:** Git · GitHub · Supabase
+**Languages:** Python · JavaScript · C++  
+**Backend:** Node.js · Express.js  
+**Database:** MongoDB · PostgreSQL  
+**Tools:** Git · GitHub · Supabase  
 **Core Concepts:** Data Structures & Algorithms
 
 ### Featured Projects
 
-[**SwiftSearch**](https://github.com/Rushikesh45-code/swiftsearch)
+[**SwiftSearch**](https://github.com/Rushikesh45-code/swiftsearch)  
 A zero-dependency, local full-text search engine built with Python. Features an inverted index, custom tokenization, relevance ranking, and persistent storage.
 
-[**File-Org**](https://github.com/Rushikesh45-code/File-Org)
+[**File-Org**](https://github.com/Rushikesh45-code/File-Org)  
 A Python CLI tool that automatically organizes files into categorized folders, with duplicate handling and safe file operations.
 
-[**Agrinex**](https://github.com/dishamohitedev/Agrinex)
+[**Agrinex**](https://github.com/dishamohitedev/Agrinex)  
 An agricultural platform. Contributed primarily to backend development.
 
-[**Personal Finance Tracker**](https://github.com/atharavamoltambe/Personal-finance-tracker)
+[**Personal Finance Tracker**](https://github.com/atharavamoltambe/Personal-finance-tracker)  
 A personal finance application. Contributed to AI integration and testing.
 
 ---
@@ -53,8 +53,3 @@ A personal finance application. Contributed to AI integration and testing.
   <a href="https://github.com/Rushikesh45-code">GitHub</a> ·
   <a href="https://www.linkedin.com/in/rushikeshshedage/">LinkedIn</a>
 </p>
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh45-code&bg_color=00000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh45-code\&bg_color=00000000\&color=FFFFFF\&line=FFFFFF\&point=FFFFFF\&area=true\&area_color=FFFFFF\&hide_border=true)" alt="GitHub contribution graph" /> \</p>
-
----
-
-\<p align="center">   \<a href="[https://github.com/Rushikesh45-code](https://github.com/Rushikesh45-code)">GitHub\</a> ·   \<a href="[https://www.linkedin.com/in/rushikeshshedage/](https://www.linkedin.com/in/rushikeshshedage/)">LinkedIn\</a> \</p>
