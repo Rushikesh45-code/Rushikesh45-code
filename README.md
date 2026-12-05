@@ -39,8 +39,20 @@ A personal finance application. Contributed to AI integration and testing.
 
 ### GitHub Activity
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Rushikesh45-code&theme=transparent&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA](https://github-readme-streak-stats.herokuapp.com/?user=Rushikesh45-code\&theme=transparent\&hide_border=true\&background=00000000\&ring=FFFFFF\&fire=FFFFFF\&currStreakLabel=FFFFFF\&sideLabels=FFFFFF\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=AAAAAA)" alt="GitHub streak statistics" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rushikesh45-code&theme=transparent&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub streak statistics" />
+</p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh45-code&bg_color=00000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" alt="GitHub contribution graph" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://github.com/Rushikesh45-code">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/rushikeshshedage/">LinkedIn</a>
+</p>
 \<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh45-code&bg_color=00000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh45-code\&bg_color=00000000\&color=FFFFFF\&line=FFFFFF\&point=FFFFFF\&area=true\&area_color=FFFFFF\&hide_border=true)" alt="GitHub contribution graph" /> \</p>
 
 ---
